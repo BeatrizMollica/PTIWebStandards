@@ -1,0 +1,204 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+line-height: 1.6;
+color: #333;
+}
+
+.container {
+width: 90%;
+max-width: 1100px;
+margin: auto;
+}
+
+h1, h2, h3 {
+margin-bottom: 20px;
+}
+
+section {
+padding: 80px 0;
+}
+
+/* HERO */
+
+.hero {
+background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1558611848-73f7eb4001ab');
+background-size: cover;
+background-position: center;
+color: white;
+min-height: 100vh;
+display: flex;
+align-items: center;
+}
+
+.hero-flex {
+display: flex;
+align-items: center;
+}
+
+.hero-text {
+max-width: 600px;
+}
+
+.hero h1 {
+font-size: 48px;
+}
+
+.btn-primary {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 25px;
+background: #00c853;
+color: white;
+text-decoration: none;
+border-radius: 30px;
+font-weight: 500;
+transition: 0.3s;
+}
+
+.btn-primary:hover {
+background: #009624;
+}
+
+/* SOBRE */
+
+.sobre-flex {
+display: flex;
+justify-content: center;
+}
+
+.sobre-text {
+max-width: 700px;
+text-align: center;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+background: #f4f4f4;
+text-align: center;
+}
+
+.cards {
+display: flex;
+justify-content: space-between;
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 40px;
+}
+
+.card {
+background: white;
+padding: 30px;
+border-radius: 10px;
+flex: 1;
+min-width: 250px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-10px);
+}
+
+/* BENEFÍCIOS */
+
+.beneficios-flex {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+margin-top: 30px;
+}
+
+.beneficio {
+background: #e8f5e9;
+padding: 15px 25px;
+border-radius: 25px;
+}
+
+/* CTA */
+
+.cta {
+background: #111;
+color: white;
+text-align: center;
+}
+
+.btn-secondary {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 25px;
+background: #00c853;
+color: white;
+text-decoration: none;
+border-radius: 30px;
+transition: 0.3s;
+}
+
+.btn-secondary:hover {
+background: #009624;
+}
+
+/* CONTATO */
+
+.formulario {
+display: flex;
+flex-direction: column;
+max-width: 500px;
+margin: 40px auto 0 auto;
+gap: 15px;
+}
+
+input, textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 8px;
+}
+
+button {
+padding: 12px;
+background: #111;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #333;
+}
+
+/* FOOTER */
+
+footer {
+background: #111;
+color: white;
+text-align: center;
+padding: 20px 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+.hero h1 {
+font-size: 32px;
+}
+
+.cards {
+flex-direction: column;
+}
+
+.hero {
+text-align: center;
+}
+
+}
